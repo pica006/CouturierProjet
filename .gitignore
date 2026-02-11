@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Streamlit (config.toml conservé pour le déploiement)
+.streamlit/*
+!.streamlit/config.toml
+
+# Dossier supp : brouillons, docs, PDF, charges (exclus du déploiement)
+supp/
+
+# PDF et documents (créés à la volée par l'app - pas dans le repo)
+pdfs/
+charges_docs/
+
+# Données locales (rappels) - créé à la volée
+data/
+
+# Images uploadées
+images/*.jpg
+images/*.jpeg
+images/*.png
+!images/.gitkeep
+
+# Base de données
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Configuration sensible
+config_local.py
+.env
